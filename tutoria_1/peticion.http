@@ -1,0 +1,16 @@
+###
+GET http://127.0.0.1:5000/lista
+Accept-Accept: application/json
+
+###
+GET http://127.0.0.1:5000/saludo
+Accept-Accept: application/json
+
+###
+POST http://127.0.0.1:5000/ingresar
+Content-Type: application/json
+
+{
+  "nombre": "miguel",
+  "edad": 30
+}

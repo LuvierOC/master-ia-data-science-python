@@ -1,0 +1,31 @@
+tags:
+  - Clientes
+summary: Obtener todos los clientes
+description: Recupera la lista completa de clientes de la base de datos
+responses:
+  200:
+    description: Lista de clientes obtenida exitosamente
+    schema:
+      type: array
+      items:
+        type: object
+        properties:
+          id:
+            type: integer
+          nombre:
+            type: string
+          telefono:
+            type: string
+          correo:
+            type: string
+          direccion:
+            type: string
+    examples:
+      application/json:
+        - id: 1
+          nombre: "Juan Pérez"
+          telefono: "3001234567"
+          correo: "juan@mail.com"
+          direccion: "Calle 123"
+  500:
+    description: Error en la base de datos

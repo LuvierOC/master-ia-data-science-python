@@ -1,0 +1,24 @@
+###
+GET http://localhost:5000/api/clientes/
+
+###
+POST  http://localhost:5000/api/clientes/
+Content-Type: application/json
+
+{
+  "nombre": "Juan Perez",
+  "telefono": "Tech Solutions",
+  "correo": "example@gmail.com",
+  "direccion": "Calle 100"
+}
+
+###
+PUT  http://localhost:5000/api/clientes/1
+Content-Type: application/json
+
+{
+  "nombre": "Juan Perez",
+  "telefono": "Tech Solutions",
+  "correo": "example@gmail.com",
+  "direccion": "Calle 100"
+}
