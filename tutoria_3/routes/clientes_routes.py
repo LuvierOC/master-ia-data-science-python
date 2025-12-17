@@ -20,7 +20,7 @@ def obtener_clientes():
         return jsonify(clientes),200
     
     except Exception as e:
-         return jsonify({"error": "error en los detalles de obtener clientes", "detalle":str(e)}), 500
+        return jsonify({"error": "error en los detalles de obtener clientes", "detalle":str(e)}), 500
     
     finally:
         if cursor:
